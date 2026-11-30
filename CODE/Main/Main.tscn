@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://b0bgppvei4kpv"]
+
+[ext_resource type="Script" uid="uid://bvdg2el3ln3m3" path="res://Main/Main.gd" id="1_amygn"]
+[ext_resource type="PackedScene" uid="uid://d0wj6gib88x1a" path="res://Level/Level.tscn" id="1_lxy7q"]
+[ext_resource type="PackedScene" uid="uid://vx4kw2e0jctr" path="res://Jumper/Jumper.tscn" id="2_ps1la"]
+[ext_resource type="PackedScene" uid="uid://deaklighxiki3" path="res://Main/PauseMenu/PauseMenu.tscn" id="4_ps1la"]
+[ext_resource type="PackedScene" uid="uid://4riuohxs72sk" path="res://Tombstone/Tombstone.tscn" id="5_6aewd"]
+
+[node name="Main" type="Node" unique_id=286885507]
+script = ExtResource("1_amygn")
+
+[node name="PauseMenu" parent="." unique_id=2077907029 instance=ExtResource("4_ps1la")]
+
+[node name="Jumper" parent="." unique_id=2132759993 instance=ExtResource("2_ps1la")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6856945, -0.15907145, -0.33496428)
+
+[node name="Level" parent="." unique_id=375347551 instance=ExtResource("1_lxy7q")]
+
+[node name="Tombstone" parent="." unique_id=89169145 instance=ExtResource("5_6aewd")]
+transform = Transform3D(1, 0, 0, 0, 0.8101973, -0.58615726, 0, 0.58615726, 0.8101973, 5.4730773, -2.506886, 0.036117077)
+
+[node name="Tombstone2" parent="." unique_id=1140964185 instance=ExtResource("5_6aewd")]
+transform = Transform3D(0.7362415, 0.6664506, -0.11744003, -0.45182404, 0.6133024, 0.64785457, 0.5037892, -0.4239152, 0.75265694, -1.0115166, -1.3231158, 0.78479576)
+
+[node name="Tombstone3" parent="." unique_id=1843481358 instance=ExtResource("5_6aewd")]
+transform = Transform3D(0.9964992, 0, 0.08360255, 0.05339544, 0.7694708, -0.63644606, -0.06432972, 0.63868195, 0.76677704, -1.0023981, 0.7686944, -1.053309)
+
+[node name="Tombstone4" parent="." unique_id=85699176 instance=ExtResource("5_6aewd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16105151, -2.4655385, 1.4338765)
+
+[node name="Tombstone5" parent="." unique_id=1367252862 instance=ExtResource("5_6aewd")]
+transform = Transform3D(0.9946092, -0.10369453, 0, 0.07411346, 0.71087575, -0.6994018, 0.07252414, 0.69563144, 0.7147287, 6.851763, -2.0192614, 1.0339503)
+
+[node name="Tombstone6" parent="." unique_id=294947571 instance=ExtResource("5_6aewd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1861677, -2.4655385, 1.9930763)
+
+[node name="Tombstone7" parent="." unique_id=1534020870 instance=ExtResource("5_6aewd")]
+transform = Transform3D(-0.026610024, 0.010058259, -0.9995953, 0.3535723, 0.9354072, 0, 0.9350287, -0.3534292, -0.02844753, 8.230426, -1.4838765, -1.6763668)
+
+[node name="Tombstone8" parent="." unique_id=1632459949 instance=ExtResource("5_6aewd")]
+transform = Transform3D(1, 0, 0, 0, 0.47635955, 0.8792506, 0, -0.8792506, 0.47635955, -1.0052942, 2.4771912, 2.4107485)

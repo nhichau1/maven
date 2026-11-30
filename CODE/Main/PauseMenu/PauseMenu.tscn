@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://deaklighxiki3"]
+
+[ext_resource type="Script" uid="uid://5xa5twrr57pi" path="res://Main/PauseMenu/PauseMenu.gd" id="1_egqmv"]
+
+[node name="PauseMenu" type="PanelContainer" unique_id=2077907029]
+process_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -39.5
+offset_top = -33.0
+offset_right = 39.5
+offset_bottom = 33.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_egqmv")
+
+[node name="VBox" type="VBoxContainer" parent="." unique_id=1941112683]
+layout_mode = 2
+
+[node name="ContinueButton" type="Button" parent="VBox" unique_id=1819541502]
+layout_mode = 2
+text = "Continue"
+
+[node name="QuitButton" type="Button" parent="VBox" unique_id=143224132]
+layout_mode = 2
+text = "Quit"

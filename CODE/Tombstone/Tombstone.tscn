@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://4riuohxs72sk"]
+
+[ext_resource type="PackedScene" uid="uid://c7dp2ymwhkkto" path="res://Tombstone/assets/tombstone.glb" id="1_hnhww"]
+[ext_resource type="Script" uid="uid://bb4mdbuhopd53" path="res://Tombstone/Tombstone.gd" id="1_mqy78"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3ydn5"]
+size = Vector3(1, 0.97766113, 0.36828613)
+
+[node name="Tombstone" type="StaticBody3D" unique_id=85699176]
+script = ExtResource("1_mqy78")
+
+[node name="tombstoneA" parent="." unique_id=1261146571 instance=ExtResource("1_hnhww")]
+
+[node name="tombstoneB" parent="." unique_id=478823129 instance=ExtResource("1_hnhww")]
+transform = Transform3D(-0.12876087, 0, 0.9916758, 0, 1, 0, -0.9916758, 0, -0.12876087, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1023247768]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4578247, -0.01361084)
+shape = SubResource("BoxShape3D_3ydn5")
